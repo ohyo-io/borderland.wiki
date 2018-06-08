@@ -1,6 +1,6 @@
 Welcome to the borderland wiki!
 
-<img src="https://raw.githubusercontent.com/wiki/ohyo-io/borderland/images/logo_borderland.png" align="left" hspace="10" vspace="6" width="256">
+<img src="https://raw.githubusercontent.com/wiki/ohyo-io/borderland/images/logo_borderland.png" align="center" hspace="10" vspace="6" width="256">
 
 Application platform powers Loadbalancers, Microservices and API Gateways
 
